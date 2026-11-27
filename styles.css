@@ -1077,11 +1077,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   background: var(--gold-gradient);
   color: #0d0f14;
   font-family: var(--font-display);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 0.3rem 0.85rem;
+  padding: 0.35rem 0.95rem;
   border-radius: var(--radius-full);
   box-shadow: 0 4px 12px rgba(198, 161, 91, 0.35);
 }
@@ -1095,7 +1095,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .pricing-badge {
   display: inline-block;
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
