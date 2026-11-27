@@ -294,6 +294,7 @@ function initBookingModal() {
   const modal = document.getElementById('booking-modal');
   const closeBtn = document.getElementById('booking-modal-close');
   const openButtons = document.querySelectorAll('[data-open-booking]');
+  const membershipButtons = document.querySelectorAll('[data-open-membership]');
   const form = document.getElementById('booking-form');
   const dateInput = document.getElementById('booking-date');
 
@@ -310,6 +311,14 @@ function initBookingModal() {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
       openModal(modal);
+    });
+  });
+
+  membershipButtons.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const planKey = btn.getAttribute('data-open-membership');
+      openBookingModalWithService(planKey);
     });
   });
 
