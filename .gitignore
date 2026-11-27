@@ -1,0 +1,13 @@
+# Local tool directories
+.agent/
+.agents/
+.aider-desk/
+.impeccable/
+.gemini/
+skills-lock.json
+
+# Node & OS
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

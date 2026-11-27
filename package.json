@@ -1,0 +1,21 @@
+{
+  "name": "spa-alpha-recovery",
+  "version": "1.0.0",
+  "description": "Sitio web oficial de Spa Alpha Recovery - Experiencia de lujo, bienestar y relajación.",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "python -m http.server 3000"
+  },
+  "keywords": [
+    "spa",
+    "wellness",
+    "luxury",
+    "jacuzzi",
+    "sauna",
+    "recovery",
+    "massage",
+    "alpha-recovery"
+  ],
+  "author": "Alpha Recovery",
+  "license": "ISC"
+}
