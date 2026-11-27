@@ -23,16 +23,25 @@ function initNavbar() {
   const header = document.querySelector('.site-header');
   if (!header) return;
 
-  const handleScroll = () => {
-    if (window.scrollY > 40) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
+  let isScrolled = false;
+  let ticking = false;
+
+  const updateHeader = () => {
+    const shouldBeScrolled = window.scrollY > 40;
+    if (shouldBeScrolled !== isScrolled) {
+      isScrolled = shouldBeScrolled;
+      header.classList.toggle('scrolled', isScrolled);
     }
+    ticking = false;
   };
 
-  window.addEventListener('scroll', handleScroll, { passive: true });
-  handleScroll();
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateHeader);
+      ticking = true;
+    }
+  }, { passive: true });
+  updateHeader();
 
   // Smooth scroll for internal links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -160,8 +169,8 @@ function initScrollReveals() {
       }
     });
   }, {
-    threshold: 0.12,
-    rootMargin: '0px 0px -40px 0px'
+    threshold: 0.08,
+    rootMargin: '0px 0px 80px 0px'
   });
 
   revealElements.forEach(el => observer.observe(el));
