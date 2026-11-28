@@ -622,12 +622,12 @@ function initAmbienceExperience() {
 
     // Background deep night spa gradient
     const bgGrad = ctx.createLinearGradient(0, 0, 0, h);
-    bgGrad.addColorStop(0, '#06080b');
-    bgGrad.addColorStop(1, '#020304');
+    bgGrad.addColorStop(0, '#0B0907');
+    bgGrad.addColorStop(1, '#070605');
     ctx.fillStyle = bgGrad;
     ctx.fillRect(0, 0, w, h);
 
-    // Flowing water caustic waves with turquoise and amber glow
+    // Flowing water caustic waves with warm amber glow
     for (let i = 0; i < 4; i++) {
       ctx.beginPath();
       const yOffset = h * 0.4 + i * 40;
@@ -644,11 +644,11 @@ function initAmbienceExperience() {
 
       const waterGrad = ctx.createLinearGradient(0, yOffset, 0, h);
       if (i % 2 === 0) {
-        waterGrad.addColorStop(0, `rgba(18, 230, 200, ${0.12 - i * 0.02})`);
-        waterGrad.addColorStop(1, 'rgba(6, 12, 18, 0.4)');
+        waterGrad.addColorStop(0, `rgba(229, 154, 62, ${0.12 - i * 0.02})`);
+        waterGrad.addColorStop(1, 'rgba(18, 15, 12, 0.4)');
       } else {
-        waterGrad.addColorStop(0, `rgba(198, 161, 91, ${0.08 - i * 0.015})`);
-        waterGrad.addColorStop(1, 'rgba(12, 10, 6, 0.3)');
+        waterGrad.addColorStop(0, `rgba(247, 198, 120, ${0.08 - i * 0.015})`);
+        waterGrad.addColorStop(1, 'rgba(11, 9, 7, 0.3)');
       }
 
       ctx.fillStyle = waterGrad;
@@ -661,7 +661,7 @@ function initAmbienceExperience() {
       const py = h * 0.75 + Math.cos(t * 2 + p) * 10;
       const glow = ctx.createRadialGradient(px, py, 0, px, py, 25);
       glow.addColorStop(0, 'rgba(255, 230, 160, 0.7)');
-      glow.addColorStop(0.5, 'rgba(198, 161, 91, 0.2)');
+      glow.addColorStop(0.5, 'rgba(229, 154, 62, 0.25)');
       glow.addColorStop(1, 'transparent');
 
       ctx.fillStyle = glow;
